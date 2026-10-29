@@ -1,3 +1,5 @@
+import { inject } from '@vercel/analytics';
+
 import {
   PUZZLES_PER_THEME,
   THEMES,
@@ -9,6 +11,8 @@ import {
   todayId,
   validatePuzzle,
 } from "./data/search-engine.js";
+
+inject();
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
